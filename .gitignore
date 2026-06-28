@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+logs/*.log
+reports/*.txt
+tickets/*.csv
+.vscode/
+.env

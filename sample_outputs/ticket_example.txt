@@ -1,0 +1,11 @@
+Ticket #1001
+Issue: Laptop running slow
+
+Diagnosis:
+- High disk usage detected
+- Background processes consuming RAM
+
+Suggested actions:
+1. Clear temporary files
+2. Restart system
+3. Check startup programs

@@ -1,0 +1,8 @@
+===== HEALTH CHECK =====
+
+✓ CPU usage normal
+✓ RAM usage normal
+⚠ Disk usage warning
+
+RESULT:
+System is under moderate stress due to storage usage.
